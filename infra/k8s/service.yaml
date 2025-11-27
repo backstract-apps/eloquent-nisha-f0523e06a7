@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: eloquent-nisha-f0523e06a7-srv
+spec:
+  selector:
+    app: eloquent-nisha-f0523e06a7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
